@@ -5,3 +5,4 @@
 好みのテキストエディタで、プロジェクトにindex.htmlファイルを追加する。  
 # Commit & sync
 # … and you’re done!
+ブラウザを起動して(_http://ユーザ名.github.io._)へ

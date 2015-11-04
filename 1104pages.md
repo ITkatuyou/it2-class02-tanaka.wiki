@@ -1,5 +1,7 @@
 # Create a repository
 # Clone the repository
+「デスクトップに設定」と書いてある緑色のボタンを押す。GitHubのデスクトップアプリが開いたら、プロジェクトを保存する。
+アプリが開かない場合は、アプリからリポジトリを複製しそれを起動する。
 # Create an index file  
 インデックスファイルの作成。  
 好みのテキストエディタで、プロジェクトにindex.htmlファイルを追加する。  

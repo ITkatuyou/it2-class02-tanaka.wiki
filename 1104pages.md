@@ -1,7 +1,7 @@
-1. Create a repository
-1. Clone the repository
-1. Create an index file  
+# Create a repository
+# Clone the repository
+# Create an index file  
 インデックスファイルの作成。  
 好みのテキストエディタで、プロジェクトにindex.htmlファイルを追加する。  
-1. Commit & sync
-1. … and you’re done!
+# Commit & sync
+# … and you’re done!

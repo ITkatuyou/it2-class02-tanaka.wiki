@@ -1,4 +1,7 @@
 # Create a repository
+リポジトリを作成する。
+「New repository」を押す。開いたページで「Repository name」にリポジトリ名を入力し「Create repository」を押すと作成される。
+画面上部にあるGitHub上の個人のユーザー名、または組織名がユーザー名になる。
 # Clone the repository
 「デスクトップに設定」と書いてある緑色のボタンを押す。GitHubのデスクトップアプリが開いたら、プロジェクトを保存する。
 アプリが開かない場合は、アプリからリポジトリを複製しそれを起動する。

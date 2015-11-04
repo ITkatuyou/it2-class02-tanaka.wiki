@@ -5,4 +5,5 @@
 好みのテキストエディタで、プロジェクトにindex.htmlファイルを追加する。  
 # Commit & sync
 # … and you’re done!
+### これでチュートリアルは終了だよ！
 ブラウザを起動して(_http://ユーザ名.github.io._)へ
